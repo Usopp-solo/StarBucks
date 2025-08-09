@@ -1,0 +1,373 @@
+* {
+    font-family: "Montserrat", sans-serif;
+    box-sizing: border-box;
+}
+ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 80px;
+    font-family: Arial, sans-serif;
+}
+li {
+    list-style: none;
+    font-size: 20px;
+}
+.gradient-text {
+    font-size: 35px;
+    font-weight: 900;
+  background: linear-gradient(to right, #34d399, #059669);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+body {
+    background-color: black;
+    color: white;
+}
+ul li a {
+    color: #ccc;
+}
+a {
+    text-decoration: none;
+
+}
+
+
+
+ .logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+nav ul li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+#menu-toggle {
+    display: none;
+}
+.burger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 25px;
+    cursor: pointer;
+}
+.burger span {
+    display: block;
+    height: 3px;
+    background: rgb(255, 255, 255);
+    z-index: 20;
+}
+/* Модальное окно */
+.modal-menu {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(102, 102, 102, 0.85);
+    z-index: 10;
+    flex-direction: column;
+    justify-content: start;
+    width: 300px;
+    height: 500px;
+}
+.modal-menu ul {
+    list-style: none;
+    text-align: end;
+    display: flex;
+    flex-direction: column;
+}
+.modal-menu ul li {
+    margin: 20px 10px;
+}
+.modal-menu ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+}
+
+/* При активации чекбокса показываем модальное окно */
+#menu-toggle:checked~.modal-menu {
+    display: flex;
+}
+@media (max-width: 800px) {
+    nav ul {
+        display: none;
+    }
+    .burger {
+        display: flex;
+    }
+}
+
+
+
+
+nav {
+    max-width: 60%;
+}
+.content h1 {
+    font-size: 35px;
+}
+.content p {
+    font-size: 18px;
+    color: #ccc;
+}
+.section1 {
+    padding: 20px 80px;
+    display: flex;
+    justify-content: space-between;
+}
+.btn {
+    padding: 12px 24px;
+    font-size: 17px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 30px;
+}
+.btn.green {
+    background: linear-gradient(to right, #34d399, #059669);
+    color: white;
+}
+.btn.dark{
+    background-color: black;
+    color: white;
+    border: 1px solid #444;
+}
+.customers {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+    font-size: 18px;
+    color: #aaa;
+}
+.customers strong {
+    font-size: 25px;
+    color: white;
+}
+.customers strong span {
+    color:  #059669;
+}
+.starbucks img {
+    width: 320px;
+    margin-top: -50px;
+    margin-right: 250px;
+}
+.container{
+    background-color: white;
+    border: none;
+    border-radius: 50px;
+    width: 1029px;
+    height: 372px;
+    display: flex;
+    justify-content: space-around;
+    margin: 150px auto;
+    position: relative;
+}
+.item{
+    width: 179px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 20px;
+}
+.item span {
+    margin-left: 30px;
+    width: 140px;
+height: 154px;
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: #35C66B;
+
+}
+.item span img{
+    /* padding-left: 50px; */
+    /* width: 150px;
+    height: 150px; */
+}
+.ako{
+    color: black;
+}
+.ako p {
+font-weight: 400;
+font-size: 18px;
+text-align: center;
+}
+.ako h1{
+font-weight: 500;
+font-size: 30px;
+text-align: center;
+}
+.item-img{
+    position: absolute;
+    top: -60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    left: -80px;
+}
+.item-img h1{
+    margin-top: -10px;
+    margin-left: -125px;
+    z-index: 1213;
+font-weight: 500;
+font-size: 32px;
+text-align: center;
+
+}
+.k {
+   width: 400px;
+}
+
+.content2 h1{
+    font-size: 45px;
+
+}
+.content2 span{
+    color: #34d399;
+}
+.content2 p{
+    width: 410px
+}
+.content2 {
+    margin-left: 900px;
+}
+.content2 img{
+    width: 400px;
+}
+.section3{
+    position: relative;
+}
+.item-img1{
+    position: absolute;
+    top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    left: 400px;
+    z-index: 230;
+    margin-top: -50px;
+    margin-left: 70px;
+}
+.item-img1 h1{
+    margin-top: -10px;
+    margin-left: -123px;
+    z-index: 1213;
+    font-weight: 500;
+    font-size: 32px;
+    text-align: center;
+    z-index: 500;
+}
+.a1{
+    position: absolute;
+    z-index: 190;
+    margin-top: -60px;
+    width: 500px;
+    margin-left: 140px;
+}
+.a{
+    position: absolute;
+    right: 4;
+    bottom: 150;
+    width: 400px;
+    margin-left: 20px;
+    margin-left: 150px;
+}
+.content3 h1 {
+    font-size: 45px;
+}
+.content3 span {
+    color: #34d399;
+    font-size: 45px;
+}
+.content3 p {
+    width: 410px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.content3 {
+    display: flex;
+     margin-top: 300px;
+     margin-left: 150px;
+}
+.coffee {
+    margin-left: 120px;
+}
+
+
+.content4 p {
+    width: 410px;
+}
+.content4 h1 {
+    font-size: 45px;
+    margin-top: -10px;
+    margin-left: 40px;
+}
+.content4 span {
+    color: #34d399;
+    font-size: 45px;
+}
+.content4 {
+    display: flex;
+    margin-left: 700px;
+}
+.luffy {
+    width: 1200px;
+    margin-left: 100px;
+}
+.content5 h1{
+    font-size: 45px;
+}
+.content5 span{
+     color: #34d399;
+}
+.content5 p {
+    width: 350px;
+}
+.usopp {
+    width: 400px;
+    margin-left: 900px;
+    margin-top: -400px;
+}
+.content5 {
+    margin-left: 150px;
+}
+.content5 img{
+    width: 300px;
+}
+.content6 img {
+    width: 70px;
+    margin-left: 1250px;
+}
+.content6 span {
+    color: #444;
+}
+.content6 ul {
+    margin-right: 300px;
+   margin-top: -260px;
+   margin-left: 380px;
+}
+.b1{
+    margin-top: -20px;
+}
+.b2{
+    margin-top: 20px;
+}
+.content6 h1{
+    color: #34d399;
+    margin-left: 130px;
+    margin-top: -135px;
+}
+.content6 p{
+    color: #34d399;
+    font-size: 21px;
+    margin-top: 138px;
+    margin-left: 120px;
+}
